@@ -21,5 +21,5 @@ To install this custom node, run the following commands in your terminal:
 
 ```bash
 cd ComfyUI
-git clone [https://github.com/iwindy910/ComfyUI-LVLM-API.git](https://github.com/iwindy910/ComfyUI-LVLM-API.git) custom_nodes/ComfyUI-LVLM-API
+git clone https://github.com/iwindy910/ComfyUI-LVLM-API.git
 .\python_embeded\python.exe -m pip install -r custom_nodes\ComfyUI-LVLM-API\requirements.txt
