@@ -13,3 +13,12 @@ This workflow demonstrates a streamlined way to connect visual inputs with Large
 As seen in the screenshot, the system analyzes a portrait to describe the subject's attire (a grey puffer jacket), the indoor setting, and the soft lighting, turning a raw image into a detailed text report.
 
 ![Workflow Screenshot](nodes.jpg)
+
+### **Installation & Usage**
+
+To install this custom node, run the following commands in your terminal:
+
+```bash
+cd ComfyUI
+git clone [https://github.com/iwindy910/ComfyUI-LVLM-API.git](https://github.com/iwindy910/ComfyUI-LVLM-API.git) custom_nodes/ComfyUI-LVLM-API
+.\python_embeded\python.exe -m pip install -r custom_nodes\ComfyUI-LVLM-API\requirements.txt
