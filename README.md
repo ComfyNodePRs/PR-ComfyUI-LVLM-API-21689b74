@@ -13,7 +13,7 @@ This workflow demonstrates a streamlined way to connect visual inputs with Large
 
 As seen in the screenshot, the system analyzes a portrait to describe the subject's attire (a grey puffer jacket), the indoor setting, and the soft lighting, turning a raw image into a detailed text report.
 
-
+![Workflow Screenshot](nodes.jpg)
 
 ### **Installation & Usage**
 
